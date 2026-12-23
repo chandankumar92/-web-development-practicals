@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chandan Kumar Singh | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Manrope:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="layout">
+
+    <aside class="sidebar">
+      <img src="photo.jpg" alt="Photo of Chandan Kumar Singh">
+      <p class="owner">Chandan Kumar Singh</p>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </aside>
+
+    <main>
+      <section id="home">
+        <h1>I build websites, and I'm working towards full stack.</h1>
+        <p class="lead">
+          First-year B.Tech student at Rungta University who enjoys coding and gaming.
+        </p>
+
+        <div class="game">
+          <h2>Test your reaction</h2>
+          <p>Press the panel, wait until it turns gold, then press again as fast as you can.</p>
+          <button type="button" id="reaction-pad" data-state="idle" aria-live="polite">Start</button>
+          <p id="best-score">No score yet.</p>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2>About Me</h2>
+        <p>
+          I like seeing an idea turn into a page that works in the browser. A full-stack developer
+          builds both the part people see (the front end) and the part that runs behind it
+          (the back end). I have started with HTML, CSS and Python, and that is the direction
+          I want to grow in.
+        </p>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+        <ol class="timeline">
+          <li>
+            <h3>B.Tech, 1st semester</h3>
+            <p>Rungta University, Bhilai</p>
+          </li>
+          <li>
+            <h3>Class 12, 2024</h3>
+            <p>Utkramit Madhyamik School, Bihar</p>
+          </li>
+          <li>
+            <h3>Class 10, 2022</h3>
+            <p>Utkramit Madhyamik School, Bihar</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <dl class="skill-list">
+          <dt>HTML</dt>
+          <dd>Structure of web pages</dd>
+          <dt>CSS</dt>
+          <dd>Design and layout</dd>
+          <dt>Python</dt>
+          <dd>Programming and problem solving</dd>
+        </dl>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="tiles">
+          <a href="../01-intro-page/index.html">
+            <strong>Introduction page</strong>
+            <span>About me, in plain HTML</span>
+          </a>
+          <a href="../02-student-form/registration.html">
+            <strong>Registration form</strong>
+            <span>Form fields and a student table</span>
+          </a>
+          <a href="../03-college-page/index.html">
+            <strong>College webpage</strong>
+            <span>HTML and CSS with a menu</span>
+          </a>
+          <a href="../04-calculator/index.html">
+            <strong>Calculator</strong>
+            <span>Four operations with JavaScript</span>
+          </a>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p><a href="mailto:chandan.kumar2@rungta.org">chandan.kumar2@rungta.org</a></p>
+        <p><a href="https://github.com/chandankumar92" target="_blank">GitHub</a></p>
+        <p><a href="https://www.linkedin.com/in/chandan-singh-561948447" target="_blank">LinkedIn</a></p>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="device">
+    <h1>Calculator</h1>
+
+    <output id="display">0</output>
+
+    <div class="numbers">
+      <label>First number <input type="number" id="first" step="any"></label>
+      <label>Second number <input type="number" id="second" step="any"></label>
+    </div>
+
+    <div class="keys">
+      <button type="button" data-operation="add">Add +</button>
+      <button type="button" data-operation="subtract">Subtract &minus;</button>
+      <button type="button" data-operation="multiply">Multiply &times;</button>
+      <button type="button" data-operation="divide">Divide &divide;</button>
+    </div>
+
+    <p id="hint" aria-live="polite">Type two numbers, then pick an operation.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

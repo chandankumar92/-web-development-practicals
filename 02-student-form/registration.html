@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 18px;
+      background: #1b1424;
+      color: #f3ede4;
+      font-family: "Trebuchet MS", Verdana, sans-serif;
+    }
+    .page { max-width: 760px; margin: 0 auto; }
+    h1, h2 { font-family: Georgia, serif; font-weight: normal; color: #d9b36c; text-align: center; }
+    h2 { margin-top: 48px; }
+    .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; }
+    .field label { display: block; margin-bottom: 6px; color: #bbaec6; }
+    .field input, .field select {
+      width: 100%;
+      padding: 10px 2px;
+      font: inherit;
+      color: #f3ede4;
+      background: #1b1424;
+      border: none;
+      border-bottom: 2px solid #43344f;
+      color-scheme: dark;
+    }
+    .field input:focus, .field select:focus { outline: none; border-bottom-color: #d9b36c; }
+    fieldset { border: none; padding: 0; margin: 26px 0; }
+    legend { color: #bbaec6; margin-bottom: 10px; }
+    fieldset label {
+      display: inline-block;
+      margin: 0 10px 8px 0;
+      padding: 8px 18px;
+      border: 1px solid #43344f;
+      border-radius: 30px;
+    }
+    input[type="radio"] { accent-color: #d9b36c; }
+    button {
+      display: block;
+      width: 100%;
+      padding: 14px;
+      font: inherit;
+      font-weight: bold;
+      color: #1b1424;
+      background: #d9b36c;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover { background: #f3ede4; }
+    table { width: 100%; border-collapse: collapse; }
+    th { color: #d9b36c; font-weight: normal; border-bottom: 2px solid #d9b36c; }
+    td { border-bottom: 1px solid #43344f; }
+    th, td { padding: 12px 8px; text-align: left; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1>Student Registration</h1>
+
+    <form action="#" method="post">
+      <div class="fields">
+        <div class="field">
+          <label for="fullname">Name</label>
+          <input type="text" id="fullname" name="fullname" required>
+        </div>
+        <div class="field">
+          <label for="mail">Email</label>
+          <input type="email" id="mail" name="mail" required>
+        </div>
+        <div class="field">
+          <label for="mobile">Phone number (10 digits)</label>
+          <input type="tel" id="mobile" name="mobile" pattern="[0-9]{10}" required>
+        </div>
+        <div class="field">
+          <label for="birthdate">Date of birth</label>
+          <input type="date" id="birthdate" name="birthdate" required>
+        </div>
+      </div>
+
+      <fieldset>
+        <legend>Gender</legend>
+        <label><input type="radio" name="gender" value="female" required> Female</label>
+        <label><input type="radio" name="gender" value="male"> Male</label>
+        <label><input type="radio" name="gender" value="other"> Other</label>
+      </fieldset>
+
+      <div class="field">
+        <label for="program">Course</label>
+        <select id="program" name="program" required>
+          <option value="">Choose your course</option>
+          <option value="btech">B.Tech</option>
+          <option value="bca">BCA</option>
+          <option value="bsc-maths">B.Sc Mathematics</option>
+        </select>
+      </div>
+
+      <p><button type="submit">Register</button></p>
+    </form>
+
+    <h2>Our students</h2>
+    <table>
+      <thead>
+        <tr><th>Roll number</th><th>Name</th><th>Course</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>101</td><td>Ananya Gupta</td><td>B.Tech</td></tr>
+        <tr><td>102</td><td>Vikash Yadav</td><td>BCA</td></tr>
+        <tr><td>103</td><td>Sneha Kumari</td><td>B.Sc Mathematics</td></tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>

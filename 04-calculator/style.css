@@ -1,0 +1,100 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: #1b1424;
+  color: #f3ede4;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+
+.device {
+  width: 100%;
+  max-width: 440px;
+  padding: 30px;
+  background: #271d33;
+  border: 1px solid #d9b36c;
+  border-radius: 24px;
+}
+
+h1 {
+  margin: 0 0 18px;
+  font-family: Georgia, serif;
+  font-weight: normal;
+  text-align: center;
+  color: #d9b36c;
+}
+
+/* The big screen that shows the answer */
+#display {
+  display: block;
+  margin-bottom: 20px;
+  padding: 22px 16px;
+  font-family: Georgia, serif;
+  font-size: 2.4rem;
+  text-align: right;
+  overflow-wrap: anywhere;
+  background: #1b1424;
+  border-radius: 12px;
+}
+
+.numbers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+label {
+  font-size: 0.9rem;
+  color: #bbaec6;
+}
+
+input {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px;
+  font-size: 1.1rem;
+  color: #f3ede4;
+  background: #1b1424;
+  border: 1px solid #43344f;
+  border-radius: 8px;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+button {
+  padding: 14px;
+  font: inherit;
+  color: #f3ede4;
+  background: transparent;
+  border: 1px solid #d9b36c;
+  border-radius: 40px;
+  cursor: pointer;
+}
+
+button:hover {
+  color: #1b1424;
+  background: #d9b36c;
+}
+
+input:focus-visible,
+button:focus-visible {
+  outline: 2px solid #f3ede4;
+  outline-offset: 2px;
+}
+
+#hint {
+  margin: 18px 0 0;
+  text-align: center;
+  color: #bbaec6;
+}
